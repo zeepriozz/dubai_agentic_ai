@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+faiss.index
+faiss.index.meta.pkl
+__MACOSX/
+.DS_Store
+*.pkl
+*.index
+*.env
+venv/
+data/
